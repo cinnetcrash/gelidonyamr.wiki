@@ -1,0 +1,1 @@
+This Nextflow pipeline, gelidonyAMR, has been developed for analyzing Salmonella Infantis genomes, including genome assembly, antimicrobial resistance (AMR) profiling, MLST and cgMLST typing. It is designed for use in a Conda environment and is part of the PhD project
